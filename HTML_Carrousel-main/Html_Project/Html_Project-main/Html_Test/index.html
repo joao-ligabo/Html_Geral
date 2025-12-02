@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elementos Visuais com HTML/CSS</title>
+
+  <!-- Fontes e Reset -->
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/normalize/2.0.1/normalize.css">
+  <link href="https://fonts.googleapis.com/css?family=PT+Sans" rel="stylesheet" type="text/css">
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav class="main-menu">
+    <ul>
+      <li>
+        <a href="#">Elementos de Navegação</a>
+        <ul class="submenu">
+          <li><a href="#accordion">Accordion</a></li>
+          <li><a href="#tabs">Abas</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Elementos de Exibição dinâmica</a>
+        <ul class="submenu">
+          <li><a href="#lightbox">Lightbox</a></li>
+          <li><a href="#flip-card">FlipCards</a></li>
+          <li><a href="#carousel">Carrossel</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Elementos de Animação e Efeitos</a>
+        <ul class="submenu">
+          <li><a href="#parallax">Parallax Scrolling</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Elementos de Interação</a>
+        <ul class="submenu">
+          <li><a href="#modals">Modals/Popups</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Elementos de UI</a>
+        <ul class="submenu">
+          <li><a href="#cards">Cards</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Elementos Visuais Interativos com HTML/CSS</h1>
+    <p>Explore cada seção para ver diferentes componentes visuais implementados com HTML e CSS.</p>
+  </header>
+
+  <section id="carousel">
+    <h2>Carrossel</h2>
+    <section class="carrossel4">
+      <div class="carrosselsenai4-container">
+        <div class="carrosselsenai4-carousel">
+          <div class="carrosselsenai4-carousel__face"><span>This is something</span></div>
+          <div class="carrosselsenai4-carousel__face"><span>Very special</span></div>
+          <div class="carrosselsenai4-carousel__face"><span>Special is the key</span></div>
+          <div class="carrosselsenai4-carousel__face"><span>For you</span></div>
+          <div class="carrosselsenai4-carousel__face"><span>Just give it</span></div>
+          <div class="carrosselsenai4-carousel__face"><span>A try</span></div>
+          <div class="carrosselsenai4-carousel__face"><span>And see</span></div>
+          <div class="carrosselsenai4-carousel__face"><span>How IT Works</span></div>
+          <div class="carrosselsenai4-carousel__face"><span>Woow</span></div>
+        </div>
+      </div>
+    </section>
+
+      <section class="carrossel">
+        <div class="carrossel-track">
+            <img src="https://picsum.photos/id/1018/600/350" alt="">
+            <img src="https://picsum.photos/id/1015/600/350" alt="">
+            <img src="https://picsum.photos/id/1016/600/350" alt="">
+            <img src="https://picsum.photos/id/1025/600/350" alt="">
+        </div>
+    </section>
+    
+
+  </section>
+
+  <section id="accordion">
+    <h2>Accordion</h2>
+    <section id="acordion1">
+      <div class="basico">
+        <details class="basic-acordion">
+          <summary>Elemento Acordeon Basic</summary>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </details>
+      </div>
+    </section>
+
+    <nav class="accordion arrows">
+      <header class="box">
+        <label for="acc-close" class="box-title">Accordion Interativo</label>
+      </header>
+      <input type="radio" name="accordion" id="cb1" />
+      <section class="box">
+        <label class="box-title" for="cb1">Item 1: Leia-me</label>
+        <label class="box-close" for="acc-close"></label>
+        <div class="box-content">Este Accordion usa o truque CSS com radio buttons para expandir e recolher. Funciona totalmente sem JavaScript!</div>
+      </section>
+
+      <input type="radio" name="accordion" id="cb2" />
+      <section class="box">
+        <label class="box-title" for="cb2">Item 2: Detalhes</label>
+        <label class="box-close" for="acc-close"></label>
+        <div class="box-content">Adicione a classe 'arrows' à nav.accordion para incluir setas indicativas de expansão.</div>
+      </section>
+
+      <input type="radio" name="accordion" id="cb3" />
+      <section class="box">
+        <label class="box-title" for="cb3">Item 3: Mais Texto</label>
+        <label class="box-close" for="acc-close"></label>
+        <div class="box-content">Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Quisque finibus tristique nisi, maximus ullamcorper ante finibus eget.</div>
+      </section>
+
+      <input type="radio" name="accordion" id="acc-close" />
+    </nav>
+  </section>
+
+  <section id="tabs">
+    <h2>Tabs (Abas)</h2>
+
+    <section class="senai3tab">
+      <div class="senai3-tabs">
+        <input type="radio" name="senai3-tabs" id="senai3-tabone" checked>
+        <label for="senai3-tabone">First tab</label>
+        <div class="senai3-tab">
+          <h1>First Tab Content</h1>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit</p>
+        </div>
+
+        <input type="radio" name="senai3-tabs" id="senai3-tabtwo">
+        <label for="senai3-tabtwo">Second tab</label>
+        <div class="senai3-tab">
+          <h1>Second Tab Content</h1>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit</p>
+        </div>
+
+        <input type="radio" name="senai3-tabs" id="senai3-tabthree">
+        <label for="senai3-tabthree">Third tab</label>
+        <div class="senai3-tab">
+          <h1>Third Tab Content</h1>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="tabbed">
+      <input type="radio" name="tabs" id="tab-nav-1" checked>
+      <label for="tab-nav-1">HTML</label>
+      <input type="radio" name="tabs" id="tab-nav-2">
+      <label for="tab-nav-2">CSS</label>
+      <input type="radio" name="tabs" id="tab-nav-3">
+      <label for="tab-nav-3">Javascript</label>
+      <input type="radio" name="tabs" id="tab-nav-4">
+      <label for="tab-nav-4">Output</label>
+
+      <div class="tabs">
+        <div><h2>HTML</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p></div>
+        <div><h2>CSS</h2><p>Maecenas dictum, urna ut consequat condimentum...</p></div>
+        <div><h2>Javascript</h2><p>Duis luctus dolor ac erat luctus hendrerit...</p></div>
+        <div><h2>Output</h2><p>Fusce vel eros eu lectus ultricies fermentum...</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="parallax">
+    <h2>Parallax Scrolling</h2>
+  </section>
+
+  <section id="parallax2">
+    <div id="content">
+    <h2>Parallax 2</h2>
+    </div>
+  </section>
+
+  <section id="cards">
+    <div class="cards-container">
+      <div class="card">
+        <img src="https://picsum.photos/300/200" alt="">
+        <h3>Título do Card</h3>
+        <p>Descrição rápida do card, algo leve e direto.</p>
+        <button>Saiba mais</button>
+      </div>
+    
+      <div class="card">
+        <img src="https://picsum.photos/301/200" alt="">
+        <h3>Outro Card</h3>
+        <p>Texto explicativo sobre o card, conteúdo leve.</p>
+        <button>Ver detalhes</button>
+      </div>
+    </div>
+    
+  </section>
+
+  <section id="modals">
+    <h2>Modals/Pop-Ups</h2>
+
+<a href="#meuModal" class="btn-modal">Abrir Modal</a>
+
+<div id="meuModal" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close">×</a>
+    <h3>Título do Modal</h3>
+    <p>Aqui é o conteúdo do popup, totalmente com HTML/CSS.</p>
+  </div>
+</div>
+
+  </section>
+
+  <section id="lightbox">
+    <h2>Galeria de Imagens com Lightbox</h2>
+
+<div class="galeria">
+  <a href="#img1"><img src="https://picsum.photos/id/1015/200" ></a>
+  <a href="#img2"><img src="https://picsum.photos/id/1016/200" ></a>
+  <a href="#img3"><img src="https://picsum.photos/id/1020/200" ></a>
+  <a href="#img4"><img src="https://picsum.photos/id/1025/200" ></a>
+</div>
+
+<!-- Lightboxes -->
+<div class="lightbox" id="img1">
+  <span class="close-lightbox"><a href="#lightbox">×</a></span>
+  <img src="https://picsum.photos/id/1015/800">
+</div>
+
+<div class="lightbox" id="img2">
+  <span class="close-lightbox"><a href="#lightbox">×</a></span>
+  <img src="https://picsum.photos/id/1016/800">
+</div>
+
+<div class="lightbox" id="img3">
+  <span class="close-lightbox"><a href="#lightbox">×</a></span>
+  <img src="https://picsum.photos/id/1020/800">
+</div>
+
+<div class="lightbox" id="img4">
+  <span class="close-lightbox"><a href="#lightbox">×</a></span>
+  <img src="https://picsum.photos/id/1025/800">
+</div>
+
+  </section>
+
+  <!-- Implemente a timeline aqui -->
+  <section id="timeline">
+    <h2>Timeline</h2>
+    <section id="timeline1">
+      <div class="timeline">
+        <div class="timelinebasica">
+          <div class="container left">
+            <div class="content">
+              <h2>2025</h2>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque, officiis? Asperiores minus tenetur
+                beatae sapiente nisi, vitae repellendus laudantium natus. Iure ab animi eius deleniti tenetur totam</p>
+            </div>
+          </div>
+          <div class="container right">
+            <div class="content">
+              <h2>2026</h2>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque, officiis? Asperiores minus tenetur
+                beatae sapiente nisi, vitae repellendus laudantium natus. Iure ab animi eius deleniti tenetur totam</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline-modern">
+      <h2>Linha do Tempo</h2>
+      <div class="timeline-modern">
+        <div class="event">
+          <div class="content">
+            <h3>2020</h3>
+            <p>Início da jornada — primeiro contato com a programação e tecnologia.</p>
+          </div>
+        </div>
+    
+        <div class="event">
+          <div class="content">
+            <h3>2021</h3>
+            <p>Criação dos primeiros projetos em HTML e CSS, e aprendizado sobre design responsivo.</p>
+          </div>
+        </div>
+    
+        <div class="event">
+          <div class="content">
+            <h3>2022</h3>
+            <p>Estudo de linguagens como JavaScript e Python, explorando o mundo do back-end.</p>
+          </div>
+        </div>
+    
+        <div class="event">
+          <div class="content">
+            <h3>2023</h3>
+            <p>Primeiros projetos completos, integrando front-end e back-end em um só sistema.</p>
+          </div>
+        </div>
+    
+        <div class="event">
+          <div class="content">
+            <h3>2024</h3>
+            <p>Trabalhos com APIs e banco de dados, deixando os projetos mais profissionais.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline-horizontal">
+      <h2>Linha do Tempo — Estilo 2</h2>
+      <div class="timeline-horizontal">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>2020</h3>
+            <p>Começo da jornada no mundo da programação e da tecnologia.</p>
+          </div>
+        </div>
+    
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>2021</h3>
+            <p>Criação de pequenos sites e domínio das bases do HTML e CSS.</p>
+          </div>
+        </div>
+    
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>2022</h3>
+            <p>Primeiro contato com JavaScript e lógica de programação mais avançada.</p>
+          </div>
+        </div>
+    
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>2023</h3>
+            <p>Desenvolvimento de projetos completos e integração com APIs.</p>
+          </div>
+        </div>
+    
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>2024</h3>
+            <p>Criação de aplicações web com foco em design responsivo e boas práticas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    
+
+  </section>
+
+  <section id="flip-card">
+    <div class="flip-container">
+      <div class="flip-card">
+        <div class="flip-card-front">
+          <h3>Frente</h3>
+          <img src="https://picsum.photos/200/200" alt="">
+        </div>
+    
+        <div class="flip-card-back">
+          <h3>Verso</h3>
+          <p>Aqui vai um texto que aparece quando o card vira!</p>
+        </div>
+      </div>
+    </div>
+    
+  </section>
+
+  <footer>
+    <p>© 2025 - Elementos Visuais com HTML e CSS</p>
+    <p>Professora Andreza Quintas</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prefixfree/1.0.6/prefixfree.min.js"></script>
+  </body>
+
+</html>
